@@ -2,7 +2,7 @@
 
 ![Documentation Banner](https://img.shields.io/badge/Documentation-Standard-blue?style=for-the-badge&logo=markdown)
 
-This document outlines the required documentation standard for our project, compliant with both **IT-Grundschutz** and **PCI DSS** frameworks.
+This document outlines the required documentation standard for the Online Payment Solution project. The standard ensures all documentation complies with: **IT-Grundschutz** and **PCI DSS** frameworks.
 
 ---
 
