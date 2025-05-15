@@ -57,4 +57,25 @@ The current prettier configuration looks like this
   ```Typescript
   (param) => { ... }
   ```
+Things that should be left out of the prettier check can be added to the **_packages/web/.prettierignore_**
 
+## ESLint
+
+The configuration for this can be found **_packages/web/eslint.config.mjs_**
+
+### Key Features
+- **TypeScript Integration**: Utilizes `typescript-eslint` with recommended configurations, including type checking.
+- **Next.js Support**: Extends configurations specific to Next.js, such as `core-web-vitals` and `typescript` rules.
+- **Spelling Checker**: Incorporates `cspell` for spell-checking in code. Supports English (`en-US`) and German (`de-DE`) languages, and allows custom words like "Gurkistan".
+- **Custom Rules**:
+  - Enforces UNIX-style line breaks (`"linebreak-style": ["error", "unix"]`).
+  - Disallows usage of `any` in TypeScript (`"@typescript-eslint/no-explicit-any": "error"`).
+  - Enforces camelCase for naming conventions (`"camelcase": "error"`).
+
+### Additional Details
+- **Compatibility**: Uses `FlatCompat` to ensure compatibility with older ESLint configurations.
+- **Dynamic Configuration**: Determines paths dynamically using Node.js utilities (`fileURLToPath` and `dirname`).
+- Words not noticed by the spellchecker can be added in the word array
+
+### Purpose
+This configuration ensures consistent code quality by adhering to TypeScript, Next.js, and spelling standards while enforcing clean formatting and naming practices.
