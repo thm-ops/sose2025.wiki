@@ -62,3 +62,14 @@ Alle Mitarbeitenden und Systeme im Projekt.
 
 ## Verantwortlich
 IT-Sicherheitsbeauftragter
+
+# Änderung: TLS-Konfiguration Webserver
+
+- **Datum**: 2025-05-15  
+- **System**: srv-web-01 (Apache)  
+- **Beschreibung**: TLS 1.0/1.1 deaktiviert  
+- **Beantragt von**: Max Muster  
+- **Freigabe durch**: IT-Leitung  
+- **Risikoanalyse**: Niedrig  
+- **Rollback-Plan**: vorhanden  
+
