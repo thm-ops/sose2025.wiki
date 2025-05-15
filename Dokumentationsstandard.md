@@ -97,10 +97,3 @@ All changes must be tracked in the version history with timestamps, authorship, 
 | Template Updates     | Documentation Owner       | Annually  |
 | Document Reviews     | Document Owner / Lead     | Annually or ad-hoc |
 | Compliance Audit     | Compliance & Security Team| Quarterly or per audit schedule |
-
-## 📎 Appendix
-
-- **Templates**: [Link to template folder]
-- **Glossary**: [Link to terminology page]
-- **Security Policy Reference**: [Link to applicable policies]
-- **Revision History**: Must be embedded at the end of each document
