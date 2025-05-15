@@ -2,6 +2,19 @@
 
 ![Documentation Banner](https://img.shields.io/badge/Documentation-Standard-blue?style=for-the-badge&logo=markdown)
 
+<div align="right">
+📝 <strong>Title</strong>: Documentation Standard<br>
+🆔 <strong>Document ID</strong>: DOC-STD-001<br>
+🔢 <strong>Version</strong>: 1.0<br>
+📅 <strong>Creation Date</strong>: 2025-05-15<br>
+🕒 <strong>Last Modified</strong>: 2023-05-15<br>
+👤 <strong>Author/Owner</strong>: Danylo Konovalenko, Taha Hussein<br>
+🏷️ <strong>Classification</strong>: Internal<br>
+👁️ <strong>Status</strong>: In Review <br>
+</div>
+
+---
+
 This document outlines the required documentation standard for the Online Payment Solution project. The standard ensures all documentation complies with: **BSI IT-Grundschutz** and **PCI DSS** frameworks.
 
 ---
@@ -160,9 +173,6 @@ In accordance with IT-Grundschutz requirements, documentation must include:
 All documentation must follow this review cycle:
 
 1. **Regular Review** ⏱️
-   - 🔴 Critical documentation: Every 6 months
-   - 🟠 Standard documentation: Annually
-   - 🟢 Supporting documentation: Every 2 years
 
 2. **Event-Based Review** 📅
    - 🔄 After significant system changes
@@ -178,25 +188,11 @@ All documentation must follow this review cycle:
 
 ---
 
-## 👥 Responsibilities
-
-| Role | Responsibility |
-|:------:|:----------------:|
-| 👑 **System Owner** | Overall accountability for documentation completeness |
-| 🛡️ **Security Team** | Review of security documentation |
-| ✅ **Compliance Officer** | Verification of regulatory compliance |
-| 🖥️ **IT Operations** | Maintenance of technical documentation |
-| 👨‍💻 **Development Team** | Code and API documentation |
-| 📚 **Documentation Owner** | Day-to-day management of documentation |
-
----
-
 ## 🛠️ Tools and Storage
 
 - 📂 All documentation must be stored in designated repositories
 - 🔐 Access controls must be applied according to classification
 - 📄 Documentation format should be version-control friendly
-- 💾 Backup procedures for documentation repositories must be implemented
 
 ---
 
