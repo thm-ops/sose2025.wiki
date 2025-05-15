@@ -75,7 +75,6 @@ The configuration for this can be found **_packages/web/eslint.config.mjs_**
 ### Additional Details
 - **Compatibility**: Uses `FlatCompat` to ensure compatibility with older ESLint configurations.
 - **Dynamic Configuration**: Determines paths dynamically using Node.js utilities (`fileURLToPath` and `dirname`).
-- Words not noticed by the spellchecker can be added in the word array
 
 ### Purpose
 This configuration ensures consistent code quality by adhering to TypeScript, Next.js, and spelling standards while enforcing clean formatting and naming practices.
