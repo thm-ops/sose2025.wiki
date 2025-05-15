@@ -1,10 +1,10 @@
-# ✅ Code Review Guidelines (nach IT-Grundschutz & PCI:DSS)
+#  Code Review Guidelines (nach IT-Grundschutz & PCI:DSS)
 
 Diese Seite beschreibt den standardisierten Ablauf von Code Reviews im Projekt. Ziel ist es, Qualität, Sicherheit und Nachvollziehbarkeit der Softwareentwicklung sicherzustellen. Die Anforderungen orientieren sich an **BSI IT-Grundschutz** und **PCI:DSS**.
 
 ---
 
-## 🧭 Allgemeiner Ablauf eines Code Reviews
+##  Allgemeiner Ablauf eines Code Reviews
 
 1. **Pull Request (PR) erstellen**  
    - Beschreibung des Ziels und der Änderung.  
@@ -28,7 +28,7 @@ Diese Seite beschreibt den standardisierten Ablauf von Code Reviews im Projekt. 
 
 ---
 
-## ✅ Checkliste für Reviewer
+##  Checkliste für Reviewer
 
 | Punkt | Beschreibung |
 |-------|--------------|
@@ -42,7 +42,7 @@ Diese Seite beschreibt den standardisierten Ablauf von Code Reviews im Projekt. 
 
 ---
 
-## 🔐 Anforderungen laut IT-Grundschutz & PCI:DSS
+##  Anforderungen laut IT-Grundschutz & PCI:DSS
 
 | Standard | Relevante Punkte |
 |----------|------------------|
@@ -51,7 +51,7 @@ Diese Seite beschreibt den standardisierten Ablauf von Code Reviews im Projekt. 
 
 ---
 
-## 📌 Best Practices
+##  Best Practices
 
 - Nutze **sprechende Branch-Namen** (`feature/xyz`, `fix/bug-123`).
 - Schreibe **klare Commit Messages**.
@@ -60,7 +60,7 @@ Diese Seite beschreibt den standardisierten Ablauf von Code Reviews im Projekt. 
 
 ---
 
-## ❗ Was **nicht** erlaubt ist
+##  Was **nicht** erlaubt ist
 
 - Direktes Pushen auf den `main`-Branch ohne Review.
 - PRs ohne Beschreibung oder Kontext.
