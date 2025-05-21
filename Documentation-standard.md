@@ -7,7 +7,7 @@
 🆔 <strong>Document ID</strong>: DOC-STD-001<br>
 🔢 <strong>Version</strong>: 1.0<br>
 📅 <strong>Creation Date</strong>: 2025-05-15<br>
-🕒 <strong>Last Modified</strong>: 2023-05-15<br>
+🕒 <strong>Last Modified</strong>: 2023-05-21<br>
 👤 <strong>Author/Owner</strong>: Danylo Konovalenko, Taha Hussein<br>
 🏷️ <strong>Classification</strong>: Internal<br>
 👁️ <strong>Status</strong>: In Review <br>
@@ -19,196 +19,52 @@ This document outlines the required documentation standard for the Online Paymen
 
 ---
 
+
 ## 🎯 Purpose
 
-The purpose of this documentation standard is to:
-- ✅ Ensure consistent documentation across the project
-- 🔒 Meet compliance requirements for IT-Grundschutz and PCI DSS
-- 🧭 Provide clear guidance for all stakeholders
-- 🛡️ Maintain security and quality standards
+The goal of this documentation standard is to:  
+- ✅ Ensure consistent, auditable documentation  
+- 🔒 Meet compliance for **IT-Grundschutz** and **PCI DSS**  
+- 🧭 Support security, quality, and operational transparency  
 
 ---
 
-## 📚 Documentation Requirements
+## ✅ Core Documentation Requirements
 
-### 1. System Documentation 🖥️
+### 1. **System & Infrastructure Documentation** 🖥️
+- 📊 Architecture diagrams (network, data flow, cloud structure)  
+- 🔌 Interface and component overviews  
+- ☁️ Infrastructure inventories (servers, services, endpoints)  
 
-#### 1.1 System Architecture
-- 🏗️ Complete architecture diagrams (network, application, data flow)
-- 🔲 System boundaries and interfaces
-- 🧩 Component descriptions and dependencies
-- 🔐 Security zones and trust boundaries
+### 2. **Security & Compliance Documentation** 🔒
+- ⚠️ Risk assessments (threats, vulnerabilities, impact)  
+- 🔑 Access control and authentication mechanisms  
+- 🔐 Encryption, monitoring, and incident response  
+- 📝 PCI DSS & IT-Grundschutz audit evidence  
 
-#### 1.2 Technical Documentation
-- 💻 Hardware specifications
-- 📋 Software inventories with versions
-- ⚙️ Configuration details
-- 💾 Source code documentation (when applicable)
-- 🔌 API documentation
+### 3. **Operational Procedures** ⚙️
+- 🛠️ Installation/configuration guides  
+- 🔧 Maintenance and update protocols  
+- 💾 Backup and recovery documentation  
+- 🚨 Incident response process  
 
-#### 1.3 Infrastructure Documentation
-- 🌐 Network diagrams
-- 🖧 Server configurations
-- ☁️ Cloud resources
-- 💠 Virtualization details
-
-### 2. Security Documentation 🔒
-
-#### 2.1 Risk Assessment
-- 🎯 Threat models
-- ⚠️ Risk analysis
-- 🔍 Vulnerability assessments
-- 🛡️ Mitigation strategies
-
-#### 2.2 Security Controls
-- 🔑 Access control mechanisms
-- 🔐 Authentication methods
-- 🔏 Encryption standards
-- 👁️ Security monitoring
-- 🚨 Incident response procedures
-
-#### 2.3 Compliance Documentation
-- ✓ Evidence of compliance with:
-  - 💳 PCI DSS requirements
-  - 🔒 IT-Grundschutz safeguards
-- 📝 Audit trails and logs
-
-### 3. Operational Documentation ⚙️
-
-#### 3.1 Procedures
-- 📥 Installation procedures
-- 🛠️ Configuration guides
-- 🔧 Maintenance processes
-- 💾 Backup and recovery procedures
-- 🚑 Emergency response protocols
-
-#### 3.2 User Documentation
-- 📘 User manuals
-- 👨‍💻 Administrator guides
-- 🆘 Support documentation
-- ❓ FAQ documents
+### 4. **Document Metadata & Version Control** 📌
+- 🆔 Document ID, author, classification, review status  
+- 🔄 Changelog and version history  
+- ✅ Mandatory review every 12 months or after major changes  
+- 🔐 Access control based on classification  
 
 ---
 
-## 📋 Documentation Format
+## 🔁 Review and Exceptions
 
-### Mandatory Metadata 📌
-Each document must include:
-- 📝 Title
-- 🆔 Document ID
-- 🔢 Version number
-- 📅 Creation date
-- 🕒 Last modification date
-- 👤 Author/Owner
-- 🏷️ Classification (Public, Internal, Confidential, Restricted)
-- 👁️ Review status
-- ✅ Approval status
-
-### Version Control 🔄
-- 📊 All documentation must be version controlled
-- 📜 Changes must be tracked with change logs
-- 🗄️ Previous versions must be archived
-
----
-
-## 💳 PCI DSS-Specific Requirements
-
-<kbd>
-<img src="https://img.shields.io/badge/PCI-DSS-orange?style=flat-square&logo=creditcard" alt="PCI DSS" />
-</kbd>
-
-In accordance with PCI DSS requirements, documentation must include:
-
-1. **Cardholder Data Environment (CDE)** 💳
-   - 🌐 Detailed network diagrams showing all connections to cardholder data
-   - ➡️ Data flow diagrams for payment card processing
-   - 📋 Inventories of system components in scope for PCI DSS
-
-2. **Security Policies** 📜
-   - 🔒 Information security policy
-   - 📱 Acceptable use policies
-   - 🚪 Access control policies
-   - 🔑 Encryption and key management documentation
-
-3. **Operational Procedures** ⚙️
-   - 👨‍💻 Secure development procedures
-   - 🔄 Change management processes
-   - 🚨 Incident response plan
-   - 🛡️ Vulnerability management program documentation
-
----
-
-## 🔒 IT-Grundschutz-Specific Requirements
-
-<kbd>
-<img src="https://img.shields.io/badge/IT-Grundschutz-green?style=flat-square&logo=shield" alt="IT Grundschutz" />
-</kbd>
-
-In accordance with IT-Grundschutz requirements, documentation must include:
-
-1. **Structure Analysis** 🏗️
-   - 📦 IT assets inventory
-   - 🌐 Network documentation
-   - 🔄 Business process mapping
-
-2. **Protection Needs Analysis** 🛡️
-   - 🏷️ Classification of information assets
-   - 🔰 Protection needs categories
-   - 📊 Impact assessment documentation
-
-3. **Modeling** 📐
-   - 🧩 IT-Grundschutz modules implementation
-   - ⚖️ Target/actual comparison documentation
-   - 📈 Safeguard implementation status
-
-4. **Basic Security Check** ✅
-   - 🔍 Implementation status of security safeguards
-   - 🔎 Gap analysis documentation
-   - 📋 Risk treatment plans
-
----
-
-## 🔄 Documentation Review Cycle
-
-All documentation must follow this review cycle:
-
-1. **Regular Review** ⏱️
-
-2. **Event-Based Review** 📅
-   - 🔄 After significant system changes
-   - 🚨 Following security incidents
-   - 🏢 After major organizational changes
-   - 📜 After regulatory updates
-
-3. **Approval Process** ✅
-   - 🔬 Technical review
-   - 🔒 Security review
-   - ✓ Compliance review
-   - 👔 Management approval
-
----
-
-## 🛠️ Tools and Storage
-
-- 📂 All documentation must be stored in designated repositories
-- 🔐 Access controls must be applied according to classification
-- 📄 Documentation format should be version-control friendly
-
----
-
-## ⚠️ Exceptions
-
-Any exceptions to this documentation standard must be:
-- 📝 Formally requested
-- ⚖️ Risk-assessed
-- ✅ Approved by management and security officer
-- 🔍 Documented with compensating controls
-- ⏳ Time-limited with a review date
+- 📅 Documents must be reviewed annually or after major updates  
+- ⚠️ Exceptions must be documented, risk-assessed, and approved by the Security Officer  
 
 ---
 
 <div align="center">
   <h3>🔒 Security | 📄 Documentation | ✅ Compliance</h3>
-  <p>This documentation standard is effective immediately and applies to all systems, applications, and processes within the organization.</p>
+  <p>This reduced standard applies to all systems and documentation produced for the Online Payment Solution project.</p>
   <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status - Active" />
-</div> 
+</div>
